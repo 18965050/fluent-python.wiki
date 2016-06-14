@@ -1,7 +1,7 @@
 ## 协程
 协程和generator很像. 基本格式为:
 ```python
-datum = yield
+var = yield [expression]
 ```
 
 coroutine是generator的进一步发展:同调用者协同工作,从调用者接受数据并产生结果给调用者

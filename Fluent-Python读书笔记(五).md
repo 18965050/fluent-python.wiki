@@ -53,7 +53,7 @@ Python中的匿名函数要求只能使用表达式, 这点和Java或JS不同.
 ![函数属性](attachment/img/5/function-attributes.png)
 
 ### 位置参数和keyword参数
-keyword-only参数可以通过放在`*`后面, 这样实参只能通过关键词赋值给形参
+keyword-only参数可以放在`*`后面, 这样实参只能通过关键词赋值给形参
 
 ### 函数注解(注意: 不是decorator)
 Python3支持对函数参数和返回值的注解

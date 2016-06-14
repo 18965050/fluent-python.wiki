@@ -131,7 +131,7 @@ class Quantity:
 
 
 class LineItem:
-    weight = Quantity()  # <8>
+    weight = Quantity()  # <8> 不再需要名称了
     price = Quantity()
 
     def __init__(self, description, weight, price):

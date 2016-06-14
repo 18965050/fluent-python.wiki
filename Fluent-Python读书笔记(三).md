@@ -93,7 +93,7 @@ set元素不能重复, set一定是可以hashable的, 但set本身不是hashable
 ![set类图](attachment/img/3/set-class-hierarchy.png)
 
 ### dict和set工作原理
-dict或set内部维护一致哈希表, 这是个稀疏矩阵, 由很多单元格组成. 每个单元格称之为bucket. 每个item对应一个bucket, bucket维护则对key的引用和对value的引用. 一般来说, Python要求哈希表中至少有1/3空闲的bucket, 如果太急的话, 将会哈希表拷贝到更大的新空间中
+dict或set内部维护一致哈希表, 这是个稀疏矩阵, 由很多单元格组成. 每个单元格称之为bucket. 每个item对应一个bucket, bucket维护则对key的引用和对value的引用. 一般来说, Python要求哈希表中至少有1/3空闲的bucket, 如果太挤的话, 将会哈希表拷贝到更大的新空间中
 
 值相同的对象, 它们的哈希一定相同. 哈希算法要求尽可能的分散item在哈希表上的位置. 
 
@@ -101,7 +101,7 @@ dict或set内部维护一致哈希表, 这是个稀疏矩阵, 由很多单元格
 
 dict工作原理
 - key一定是hashable对象, 满足如下要求:
-	- 通过 `__hash()__`支持hash()函数调用, 且多次调用返回值相同
+	- 通过 `__hash()__`支持hash()函数调用, 且多次调用返回值相同(幂等)
 	- 通过 `__eq()__`支持比较运算
 	- 值相同的对象, 它们的哈希一定相同.
 	- 用户定义的hashable对象, 当实现 `__eq()__`方法时, 一定要实现`__hash()__`方法
