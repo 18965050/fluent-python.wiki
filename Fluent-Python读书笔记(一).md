@@ -11,7 +11,7 @@ python doctest运行的两种方式:
 	    doctest.testmod()
 	```
 
-- % python -m doctest [-v] <python-file>
+- python -m doctest [-v] <python-file>
 
 special method(magic method): python 内部有很多以`__`开头和结尾的函数, 称之为特殊(魔术)函数. 这些函数在进行比如:
 - 迭代操作
