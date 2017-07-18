@@ -78,7 +78,7 @@ StopIteration
 
 ![coroutine调用流程](attachment/img/11/coroutine-work-flow.png)
 
-###使用装饰器来装饰协程
+### 使用装饰器来装饰协程
 使用协程的一般步骤为:
 - 创建协程
 - 调用`next()`方法
